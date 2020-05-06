@@ -1,0 +1,3 @@
+## Welcome to the springboot-starter-kit wiki!
+
+More to come soon...
